@@ -1,0 +1,71 @@
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[08:58:51] 
+[08:58:51] Server Plugins
+[08:58:51] --------------
+[08:58:51]  Loading plugin: crashdetect.dll
+[08:58:51]   Failed.
+[08:58:51]  Loading plugin: mysql.dll
+[08:58:52]   Failed.
+[08:58:52]  Loading plugin: sscanf.dll
+[08:58:52]   Failed.
+[08:58:52]  Loading plugin: streamer.dll
+[08:58:52]   Failed.
+[08:58:52]  Loading plugin: pawncmd.dll
+[08:58:52] [Pawn.CMD] plugin v3.3.5 loading...
+[08:58:52] [Pawn.CMD] 
+
+    | Pawn.CMD 3.3.5 | 2016 - 2021
+    |--------------------------------
+    | Author and maintainer: katursis
+
+
+    | Compiled: Sep 12 2021 at 15:28:55
+    |--------------------------------------------------------------
+    | Repository: https://github.com/katursis/Pawn.CMD
+
+[08:58:52]   Loaded.
+[08:58:52]  Loading plugin: pawnregex.dll
+[08:58:52] Pawn.Regex plugin v1.1.2 by urShadow loaded
+[08:58:52]   Loaded.
+[08:58:52]  Loading plugin: pawnraknet.dll
+[08:58:52] [Pawn.RakNet] plugin v1.5.1 loading...
+[08:58:52] [Pawn.RakNet] 
+
+    | Pawn.RakNet 1.5.1 | 2016 - 2021
+    |--------------------------------
+    | Author and maintainer: katursis
+
+
+    | Compiled: Sep 26 2021 at 12:04:10
+    |--------------------------------------------------------------
+    | Repository: https://github.com/katursis/Pawn.RakNet
+    |--------------------------------------------------------------
+    | Wiki: https://github.com/katursis/Pawn.RakNet/wiki
+
+[08:58:52]   Loaded.
+[08:58:52]  Loading plugin: Whirlpool.dll
+[08:58:52]   Failed.
+[08:58:52]  Loading plugin: json.dll
+[08:58:53]   Failed.
+[08:58:53]  Loading plugin: discord-connector.dll
+[08:58:53]   Failed.
+[08:58:53]  Loaded 3 plugins.
+
+[08:58:53] 
+[08:58:53] Filterscripts
+[08:58:53] ---------------
+[08:58:53]   Loading filterscript 'ls_elevator.amx'...
+[08:58:53]   Loading filterscript 'Mapas.amx'...
+[08:58:53]   Loading filterscript 'godmode.amx'...
+[08:58:54]   Loaded 3 filterscripts.
+
+[08:58:54] Script[gamemodes/BZ.amx]: Run time error 19: "File or function is not found"
+[08:58:54] Number of vehicle models: 0
